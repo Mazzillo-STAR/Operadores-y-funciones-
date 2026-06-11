@@ -1,0 +1,82 @@
+Proceso TodosLosOperadoresYFunciones
+
+    Definir a, b Como Real
+    Definir edad Como Entero
+
+    Escribir "Ingrese el primer número:"
+    Leer a
+
+    Escribir "Ingrese el segundo número:"
+    Leer b
+
+    Escribir "Ingrese su edad:"
+    Leer edad
+
+    Escribir ""
+    Escribir "===== OPERADORES ARITMÉTICOS ====="
+    Escribir "Suma: ", a + b
+    Escribir "Resta: ", a - b
+    Escribir "Multiplicación: ", a * b
+
+    Si b <> 0 Entonces
+        Escribir "División: ", a / b
+        Escribir "Módulo: ", a MOD b
+    Sino
+        Escribir "No se puede dividir entre cero."
+    FinSi
+
+    Escribir "Potencia (a^b): ", a ^ b
+
+    Escribir ""
+    Escribir "===== OPERADORES RELACIONALES ====="
+    Escribir "a > b = ", a > b
+    Escribir "a < b = ", a < b
+    Escribir "a = b = ", a = b
+    Escribir "a >= b = ", a >= b
+    Escribir "a <= b = ", a <= b
+    Escribir "a <> b = ", a <> b
+
+    Escribir ""
+    Escribir "===== OPERADORES LÓGICOS ====="
+    Escribir "(a > b) Y (edad >= 18): ", (a > b) Y (edad >= 18)
+    Escribir "(a > b) O (edad >= 18): ", (a > b) O (edad >= 18)
+    Escribir "NO(a > b): ", NO(a > b)
+
+    Escribir ""
+    Escribir "===== FUNCIONES MATEMÁTICAS ====="
+
+    Si a >= 0 Entonces
+        Escribir "RAIZ(a): ", RAIZ(a)
+    Sino
+        Escribir "RAIZ(a): No existe para negativos"
+    FinSi
+
+    Escribir "ABS(a): ", ABS(a)
+
+    Si a > 0 Entonces
+        Escribir "LN(a): ", LN(a)
+    Sino
+        Escribir "LN(a): Solo para números positivos"
+    FinSi
+
+    Escribir "EXP(a): ", EXP(a)
+
+    Escribir "SEN(a): ", SEN(a)
+    Escribir "COS(a): ", COS(a)
+    Escribir "TAN(a): ", TAN(a)
+
+    Si a >= -1 Y a <= 1 Entonces
+        Escribir "ASEN(a): ", ASEN(a)
+        Escribir "ACOS(a): ", ACOS(a)
+    Sino
+        Escribir "ASEN(a) y ACOS(a): requieren valores entre -1 y 1"
+    FinSi
+
+    Escribir "ATAN(a): ", ATAN(a)
+
+    Escribir "TRUNC(a): ", TRUNC(a)
+    Escribir "REDON(a): ", REDON(a)
+
+    Escribir "AZAR(100): ", AZAR(100)
+
+FinProceso
